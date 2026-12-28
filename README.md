@@ -1,23 +1,23 @@
 # AI Code Generator & Explainer 🚀
 
-An AI-powered application that generates Python code from natural language prompts and explains the generated code in simple terms.
+An AI-powered application that generates code in multiple programming languages from natural language prompts and provides simple explanations of the generated code.
 
-Built using **LangChain, Hugging Face, TinyLlama, and Streamlit**, this project demonstrates the practical implementation of Large Language Models (LLMs) with LangChain Runnable Chains.
+Built using **Python, LangChain, Hugging Face, TinyLlama, and Streamlit**, this project demonstrates how Large Language Models (LLMs) can be integrated into an interactive application for code generation and explanation.
 
 ## ✨ Features
 
-- **AI Code Generation:** Generate Python code using natural language instructions.
-- **Code Explanation:** Get simple explanations of generated code.
-- **Interactive UI:** User-friendly interface built with Streamlit.
-- **Local LLM:** Uses TinyLlama 1.1B Chat Model through Hugging Face.
-- **LangChain Integration:** Uses prompt templates, output parsers, and runnable chains.
-- **Efficient Model Loading:** Uses Streamlit caching to avoid repeatedly loading the model.
+- **Multi-Language Code Generation:** Generate code in different programming languages such as Python, Java, C, C++, JavaScript, and more.
+- **Code Explanation:** Get easy-to-understand explanations of generated code.
+- **Natural Language Input:** Describe a programming problem in simple English.
+- **Interactive Web Interface:** User-friendly interface developed with Streamlit.
+- **LLM Integration:** Uses TinyLlama 1.1B Chat Model through Hugging Face.
+- **LangChain Integration:** Implements prompt templates, output parsers, and runnable chains.
+- **Model Caching:** Avoids repeatedly loading the model using Streamlit caching.
 
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
 - Python
 - LangChain
-- LangChain Hugging Face
 - Hugging Face Transformers
 - TinyLlama 1.1B
 - Streamlit
@@ -35,7 +35,7 @@ code-generator-and-explainer/
 └── .gitignore
 ```
 
-## ⚙️ Installation & Setup
+## ⚙️ Installation
 
 ### 1. Clone the repository
 
@@ -49,17 +49,10 @@ git clone https://github.com/YOUR_USERNAME/code-generator-and-explainer.git
 cd code-generator-and-explainer
 ```
 
-### 3. Create a virtual environment using uv
+### 3. Create a virtual environment
 
 ```bash
 uv venv
-```
-
-Activate the environment:
-
-**Windows:**
-```bash
-.venv\Scripts\activate
 ```
 
 ### 4. Install dependencies
@@ -76,38 +69,40 @@ uv run streamlit run code_app.py
 
 ## 🧠 How It Works
 
-1. The user enters a natural language prompt.
-2. LangChain's ChatPromptTemplate prepares the input.
-3. TinyLlama generates the requested Python code.
-4. The generated response is processed using StrOutputParser.
+1. Enter a programming problem using natural language.
+2. The LangChain prompt template processes the input.
+3. TinyLlama generates code based on the given instructions.
+4. The generated code is extracted and displayed.
 5. The generated code is passed to another prompt template.
-6. TinyLlama generates a simple explanation of the code.
-7. Streamlit displays both the code and explanation.
+6. The LLM generates a simple explanation.
+7. Both the code and its explanation are displayed through Streamlit.
 
-## 📌 Example
+## 💡 Example
 
 **Input:**
+
 ```text
-Write a Python program to check whether a number is palindrome.
+Write a Java program to check whether a number is prime.
 ```
 
 **Output:**
-- Generated Python code.
-- Step-by-step explanation of the generated code.
 
-## 🚀 Future Improvements
+- Generated Java code.
+- Simple explanation of the generated code.
 
-- Support for multiple programming languages.
+You can also request solutions in Python, C, C++, JavaScript, and other programming languages.
+
+## 🔮 Future Improvements
+
 - Code debugging and error detection.
 - Code optimization suggestions.
-- Download generated code as a Python file.
 - Support for additional LLM models.
-- Conversation history.
+- Download generated code.
+- Code conversion between programming languages.
+- Chat history and conversation support.
 
 ## 👨‍💻 Author
 Kul Bakshi <br>
-Developed as a hands-on project to explore Large Language Models, LangChain, Hugging Face, and AI-powered application development.
+Developed as a hands-on project to explore Generative AI, Large Language Models, LangChain, and Hugging Face.
 
----
-
-⭐ If you find this project useful, consider giving it a star!
+If you find this project useful, don't forget to ⭐ the repository!
