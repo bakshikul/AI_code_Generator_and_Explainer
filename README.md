@@ -142,5 +142,3 @@ GitHub: [@bakshikul](https://github.com/bakshikul)
 ## ⭐ Support
 
 If you find this project interesting or useful, consider giving the repository a star!
-
-**Repository:** [AI Code Generator & Explainer](https://github.com/bakshikul/AI_code_Generator_and_Explainer)
