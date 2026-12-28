@@ -105,7 +105,7 @@ Write a Python program to check whether a number is palindrome.
 - Conversation history.
 
 ## 👨‍💻 Author
-
+Kul Bakshi
 Developed as a hands-on project to explore Large Language Models, LangChain, Hugging Face, and AI-powered application development.
 
 ---
