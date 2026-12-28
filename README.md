@@ -27,7 +27,7 @@ This project uses **LangChain, Hugging Face, TinyLlama, and Streamlit** to demon
 ## 📂 Project Structure
 
 ```text
-Ai_code_Generator_and_Explainer/
+AI_code_Generator_and_Explainer/
 │
 ├── code_app.py
 ├── passthrough_runnable.py
@@ -41,13 +41,13 @@ Ai_code_Generator_and_Explainer/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/bakshikul/Ai_code_Generator_and_Explainer.git
+git clone https://github.com/bakshikul/AI_code_Generator_and_Explainer.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd Ai_code_Generator_and_Explainer
+cd AI_code_Generator_and_Explainer
 ```
 
 ### 3. Create a virtual environment
@@ -143,4 +143,4 @@ GitHub: [@bakshikul](https://github.com/bakshikul)
 
 If you find this project interesting or useful, consider giving the repository a star!
 
-**Repository:** [AI Code Generator & Explainer](https://github.com/bakshikul/Ai_code_Generator_and_Explainer)
+**Repository:** [AI Code Generator & Explainer](https://github.com/bakshikul/AI_code_Generator_and_Explainer)
