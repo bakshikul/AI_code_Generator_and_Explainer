@@ -23,7 +23,6 @@ This project uses **LangChain, Hugging Face, TinyLlama, and Streamlit** to demon
 | Hugging Face | Model integration |
 | TinyLlama 1.1B | Language model |
 | Streamlit | Web application interface |
-| PyTorch | Deep learning framework |
 
 ## 📂 Project Structure
 
